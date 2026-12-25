@@ -1,0 +1,4 @@
+Restored native visualization count 10
+Restored native element count 403
+Restored native trace variables ['GVL_SYNCHRONEX.rPTotal', 'GVL_SYNCHRONEX.rDemandTotal', 'GVL_SYNCHRONEX.rSourceCap', 'GVL_SYNCHRONEX.rISource', 'GVL_SYNCHRONEX.rPFTotal', 'GVL_SYNCHRONEX.rServicePctCritical', 'GVL_SYNCHRONEX.rEnergyTotal', 'GVL_SYNCHRONEX.rLoadServedCount', 'GVL_SYNCHRONEX.rSourceId', 'GVL_SYNCHRONEX.rRemainingP']
+Restored core/HMI/Alarm/WebVisu/Trace actual native exports saved; no project changes or runtime login

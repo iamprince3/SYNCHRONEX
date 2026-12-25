@@ -1,0 +1,34 @@
+VISU_Main native element count 40
+VISU_SingleLine native element count 36
+VISU_Sources native element count 34
+VISU_Transformers native element count 37
+VISU_Loads native element count 111
+VISU_Motors native element count 39
+VISU_Energy native element count 24
+VISU_PowerQuality native element count 29
+VISU_Alarms native element count 26
+VISU_Diagnostics native element count 27
+Native Trace channels ['GVL_SYNCHRONEX.rPTotal', 'GVL_SYNCHRONEX.rDemandTotal', 'GVL_SYNCHRONEX.rSourceCap', 'GVL_SYNCHRONEX.rISource', 'GVL_SYNCHRONEX.rPFTotal', 'GVL_SYNCHRONEX.rServicePctCritical', 'GVL_SYNCHRONEX.rEnergyTotal', 'GVL_SYNCHRONEX.rLoadServedCount', 'GVL_SYNCHRONEX.rSourceId', 'GVL_SYNCHRONEX.rRemainingP']
+Isolated native CODESYS simulator verified
+Application state run
+Acceptance harness disabled startup True
+{'expected': False, 'tag': 'xRunLatch', 'observed': 'FALSE', 'id': 'S01', 'status': 'PASS'}
+{'expected': 0, 'tag': 'rPTotal', 'observed': 'REAL#0', 'id': 'S02', 'status': 'PASS'}
+{'expected': 1, 'tag': 'rSourceId', 'observed': 'REAL#1', 'id': 'S03', 'status': 'PASS'}
+Native Trace editor downloaded and started
+{'expected': 92, 'tag': 'rPTotal', 'observed': 'REAL#92', 'id': 'S04', 'status': 'PASS'}
+{'expected': 115, 'tag': 'rSTotal', 'observed': 'REAL#115', 'id': 'S05', 'status': 'PASS'}
+{'expected': 0.80000000000000004, 'tag': 'rPFTotal', 'observed': 'REAL#0.8', 'id': 'S06', 'status': 'PASS'}
+{'expected': 2, 'tag': 'rSourceId', 'observed': 'REAL#2', 'id': 'S07', 'status': 'PASS'}
+{'expected': 65, 'tag': 'rPTotal', 'observed': 'REAL#65', 'id': 'S08', 'status': 'PASS'}
+{'expected': 0, 'tag': 'rPTotal', 'observed': 'REAL#0', 'id': 'S09', 'status': 'PASS'}
+{'expected': True, 'tag': 'xAlarmNoSource', 'observed': 'TRUE', 'id': 'S10', 'status': 'PASS'}
+{'expected': True, 'tag': 'xAlarmAny', 'observed': 'TRUE', 'id': 'S11', 'status': 'PASS'}
+{'expected': 1, 'tag': 'rSourceId', 'observed': 'REAL#1', 'id': 'S12', 'status': 'PASS'}
+{'expected': 0, 'tag': 'rPTotal', 'observed': 'REAL#0', 'id': 'S13', 'status': 'PASS'}
+{'expected': False, 'tag': 'xRunLatch', 'observed': 'FALSE', 'id': 'S14', 'status': 'PASS'}
+{'expected': False, 'tag': 'xAlarmNoSource', 'observed': 'FALSE', 'id': 'S15', 'status': 'PASS'}
+Actual native trace saved: True bytes=15378
+FINAL SMOKE SUMMARY {'native_webvisu_browser_runtime_verified': False, 'failed': 0, 'passed': 15, 'isolated_native_simulation': True, 'trace_limitation': '', 'alarm_trigger_readback_verified': True, 'native_trace_record_captured': True, 'alarm_manager_historical_storage_verified': False, 'checks': 15, 'disabled_test_harness_at_start': True}
+Native final smoke simulator STOPPED
+Native final smoke simulator LOGGED OUT

@@ -1,0 +1,16 @@
+Ten native visualization objects retained: ['VISU_Main', 'VISU_SingleLine', 'VISU_Sources', 'VISU_Transformers', 'VISU_Loads', 'VISU_Motors', 'VISU_Energy', 'VISU_PowerQuality', 'VISU_Alarms', 'VISU_Diagnostics']
+Actual configured native trace exported
+Application child objects ['PRG_M15_HMI_Diagnostics', 'Taskkonfiguration', 'Library Manager', 'PRG_M14_Production', 'PRG_M13_Alarms', 'PRG_M12_Faults', 'PRG_M11_Energy', 'PRG_M10_Power_Factor', 'PRG_M09_Voltage_Current', 'PRG_M08_Motor_Feedback', 'PRG_M07_Priority_Allocation', 'PRG_M06_Demand', 'PRG_M05_Distribution', 'PRG_M04_Transformer_Monitoring', 'PRG_M03_Virtual_Sources', 'PRG_M02_Operating_Mode', 'PRG_M01_Initialization', 'PLC_PRG', 'GVL_SYNCHRONEX', 'GVL_SYNCHRONEX_TEST', 'PRG_Acceptance', 'PRG_TestPhase_10', 'PRG_TestPhase_20', 'PRG_TestPhase_30', 'PRG_TestPhase_40', 'PRG_TestPhase_50', 'PRG_TestPhase_60', 'PRG_TestPhase_70', 'PRG_TestPhase_80', 'PRG_TestPhase_90', 'PRG_TestPhase_100', 'PRG_TestPhase_110', 'PRG_TestPhase_120', 'PRG_TestPhase_130', 'PRG_TestPhase_135', 'PRG_TestPhase_140', 'PRG_TestPhase_150', 'PRG_TestPhase_160', 'PRG_TestPhase_170', 'PRG_TestPhase_180', 'Visualization Manager', 'VISU_SingleLine', 'VISU_Energy', 'VISU_Alarms', 'VISU_Diagnostics', 'Alarm Configuration', 'TRACE_SYNCHRONEX', '__VisualizationStyle', 'VISU_Main', 'VISU_Sources', 'VISU_Transformers', 'VISU_Loads', 'VISU_Motors', 'VISU_PowerQuality']
+Saved native corrected visualization import
+CATEGORY Offline Help
+No Offline Help installed |  | None
+CATEGORY Export/Import
+Exporting object 'TRACE_SYNCHRONEX [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_Trace_Actual.export' | TRACE_SYNCHRONEX | 
+CATEGORY Build
+------ Build started: Application: Device.Application ------- |  | None
+Typify code... |  | None
+Compile complete -- 0 errors, 0 warnings |  | None
+CATEGORY Additional code checks
+Additional code checks ... |  | None
+Additional code checks complete -- 0 errors |  | None
+HMI LITERAL CORRECTION NATIVE BUILD RETURNED AND SAVED

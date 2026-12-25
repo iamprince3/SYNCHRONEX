@@ -1,0 +1,14 @@
+# CODESYS project local/generated files
+*.opt
+*.project~
+*.bak
+*.precompilecache
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+*.simulation.*
+*_RECOVERED_*.project
+Checkpoints/
+Native_Import/
+*.tmp
+__pycache__/

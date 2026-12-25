@@ -1,0 +1,106 @@
+# SYNCHRONEX
+## Intelligent Industrial Power Distribution & Automated Load Management System
+
+**Developer:** Prince Kumar, B.Tech Electrical Engineering, Sandip University, Nashik.
+
+SYNCHRONEX is an academic **isolated virtual PLC** power-allocation and monitoring system in native CODESYS Ladder Diagram (IEC 61131-3). It is not physical switchgear control or a certified electrical protection system.
+
+### Verified implementation
+
+| Item | Actual evidence |
+|---|---|
+| Functional modules | 15 independent native LD programs |
+| Application Ladder networks | 963 titled networks, plus one central initialization rung; no ST bodies |
+| Native task | MainTask, 100 ms |
+| Native compile | 0 errors, 0 warnings; additional code checks 0 errors |
+| Functional acceptance | 63/63 actual native assertions and independent readback comparisons PASS; 37.404 s |
+| Final integrated smoke | 15/15 PASS; default acceptance harness disabled |
+| HMI | 10 native screens, 403 elements, 135 live value bindings, 88 status-color bindings and 41 native write-variable inputs |
+| Trace | Native TRACE_SYNCHRONEX recorded 10 channels, 79 samples/channel; actual saved CSV |
+| Alarm Manager | Native nine-trigger group and AlarmStorage configuration, live PLC alarm trigger readback verified |
+| WebVisu | Native object configuration for VISU_Main/synchronex; browser serving not independently verified |
+| Archive | Native project-only projectarchive; independent extraction and clean 0-error, 0-warning rebuild |
+
+### Architecture
+
+![Functional control block diagram](Documentation/Figures/Revised_Functional_Control_Block_Diagram.png)
+
+![Conceptual single-line diagram](Documentation/Figures/Revised_Conceptual_Single_Line.png)
+
+- 24 fictional loads, 2 independent 63 kVA transformer budgets, 3 mutually exclusive mathematical virtual supply choices (100, 70 and 40 kW).
+- Priority order: critical, essential, discretionary, with deterministic ordering inside each cohort.
+- Requested active demand, source kW residual and bank kVA residual checked before each allocation; measured delivered power based on modeled feedback.
+- Native standard timers, edge triggers, counters, contacts, coils, comparisons and arithmetic blocks.
+- Balanced 400 V nominal RMS measurements at fixed modeled PF 0.8; P/Q/S, I, energy and service-availability accounting.
+
+### Verified observed scenarios
+
+| Scenario | Actual delivered kW | Additional evidence |
+|---|---:|---|
+| Preferred source | 92 | 115 kVA, 69 kvar, 0.8 PF, 165.988 A, 16 loads served |
+| Secondary source | 65 | 13 served |
+| Tertiary source | 36 | 9 served |
+| No virtual source | 0 | supervisory alarm triggers |
+| Bank A disabled | 48 | independent B-bank budget |
+| Bank B disabled | 44 | independent A-bank budget |
+| B04 fault injection | 86.5 | affected load excluded |
+| Manual A01 + B01 | 4.5 | two requested critical loads served |
+| STOP/restoration | 0 | isolated simulator stopped safely |
+
+![Chart from actual native Trace CSV](Documentation/Figures/Actual_Native_Trace_Power_Chart.png)
+
+The trace chart is plotted from genuine native CODESYS Trace data, not a screenshot. Actual runtime logs and the 63-case CSV/JSON records are included. The first native acceptance run observed 34 passes and 29 failures; the missing timer Q output publication was corrected in native LD, then the unchanged test matrix passed 63/63. The final integrated UI build similarly resolved quoted input literals and initial alarm-enum generation issues. Failed and corrected evidence are preserved.
+
+### Open and run
+
+1. Open `SYNCHRONEX.project` using installed CODESYS V3.5 SP22 Patch 5 with CODESYS Control Win V3 x64 3.5.22.50. Alternatively extract `SYNCHRONEX.projectarchive` to a new directory. The archive contains the native project only, not vendor libraries or global PC settings; use the compatible installed CODESYS environment.
+2. Verify MainTask interval 100 ms and `GVL_SYNCHRONEX.rCycleSec=0.1` seconds; build. Do not run unless native compile is clean and **built-in Simulation mode** is verified. Do not scan, connect to or operate physical PLCs or electrical equipment.
+3. In simulation, start with `GVL_SYNCHRONEX_TEST.xTestEnable=FALSE`. Start/Stop/Reset and simulation fault/mode inputs are native Write Variable actions or CODESYS watch values. To simulate a momentary start, set `GVL_SYNCHRONEX.xStart=TRUE` then return it FALSE; `xStop` dominates. Some controls use a native TRUE/FALSE entry dialog rather than one-click toggle.
+4. Use `VISU_Main` and native navigation to monitor model values. Native WebVisu has start view VISU_Main and configured page name `synchronex`; no browser URL is asserted because serving has not been independently verified.
+5. For isolated acceptance only, arm `GVL_SYNCHRONEX_TEST.xTestEnable`, then verify native completion and actual test counters. The harness has 20 separate LD POUs and is not included in the 963 application-network count. Restore disabled/stopped defaults after completion and log out.
+6. Use the native Trace editor on the isolated simulator to download, start, stop and save. The actual native captured trace is provided. AlarmStorage history persistence and end-user HMI click behavior were not independently verified.
+
+### Actual native screenshots
+
+![VISU_Main — isolated simulation, running](Screenshots/Native_HMI/01_VISU_Main_Live.jpg)
+
+![Source-selection Ladder editor](Screenshots/Ladder_Logic/03_M03_Source_Selection_Rungs_13_16.jpg)
+
+The image gallery contains **12 genuine native CODESYS views**, not generated UI images. See the [Ladder capture index](Screenshots/Ladder_Logic/CAPTURE_STATUS.md) and [HMI capture index](Screenshots/Native_HMI/CAPTURE_STATUS.md). Individual screenshots of all 963 networks are unavailable; the complete actual LD [network register](Documentation/Native_Ladder_Network_Documentation.csv) and [PLCopen source](Source_Code/Ladder/SYNCHRONEX_Core_Native.plcopen.xml) remain available. The 979-page native print did not save a PDF.
+
+### Download and restore
+
+- [Original native project](SYNCHRONEX.project) and [native project archive](SYNCHRONEX.projectarchive).
+- [64-page technical report (PDF)](Documentation/SYNCHRONEX_Technical_Report.pdf) and [editable Word report](Documentation/SYNCHRONEX_Technical_Report.docx).
+- [Actual corrected acceptance results](Verification/Run02_Core_63Pass/Native_Acceptance_Observed_Results.csv), [final integrated smoke results](Verification/Native_Final_Smoke_Results.json), [actual Trace CSV](Verification/Native_TRACE_SYNCHRONEX_Final.csv), and [independent archive restore build](Verification/Native_Archive_Restore.log).
+- [SHA-256 and size manifest](MANIFEST_SHA256.csv) covers each tracked file except the manifest itself. Use the GitHub Code > Download ZIP button or clone the repository. For independent integrity checking on Windows from the extracted directory, run the following in PowerShell:
+
+```powershell
+$manifest = Import-Csv '.\MANIFEST_SHA256.csv'
+foreach ($row in $manifest) {
+    $f = Get-Item -LiteralPath $row.Path -ErrorAction Stop
+    $hash = (Get-FileHash -LiteralPath $f.FullName -Algorithm SHA256).Hash
+    if ($f.Length -ne [long]$row.Bytes -or $hash -ne $row.SHA256) {
+        throw "Integrity check failed: $($row.Path)"
+    }
+}
+"Verified $($manifest.Count) files."
+```
+
+### Repository structure
+
+- `SYNCHRONEX.project` and `SYNCHRONEX.projectarchive`: original native deliverables.
+- `Source_Code/`: actual CODESYS PLCopen LD exports and native GVL declarations; native HMI, Alarm, WebVisu, Trace exports.
+- `Documentation/`: technical report, native network documentation, variable/load/alarm and HMI registers, calculations, architecture, actual native Trace figure.
+- `Verification/`: actual compiler and runtime evidence, first failed run, corrected 63-pass run, final 15-pass smoke, native trace and archive restore proof.
+- `Screenshots/Ladder_Logic/`: nine genuine native CODESYS captures (five application views, four acceptance harness views); individual screenshot coverage of all 963 rungs is not available.
+- `Screenshots/Native_HMI/`: three genuine native VISU_Main captures, including running and stopped states.
+
+All core logic is IEC Ladder. The approved native CODESYS built-in scripting interface was used only to orchestrate IDE import/build, simulation data collection and verification. It is not an application dependency. No external backend, JavaScript, React, Python model, database or external simulation engine is included.
+
+### Limitations
+
+Synthetic balanced nominal voltage and fixed common PF; no measured harmonics, transient network behavior, insulation design, short-circuit calculations, actual transformers/relays/switchgear, physical grid control, certified electrical protection, SCADA communications or field commissioning. Native alarm trigger readback was verified but AlarmStorage history persistence was not independently checked. WebVisu is configured and compiled; native browser-runtime serving is not claimed. See the technical report and exact evidence for the complete scope.
+### Licensing
+
+Original project software: [MIT license](LICENSE). [Third-party notices and exclusions](THIRD_PARTY_NOTICES.md).

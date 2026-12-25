@@ -1,0 +1,14 @@
+Reopened exact final native project successfully: D:\Project\SYNCHRONEX\SYNCHRONEX.project
+Native export_doc file exists: False
+Native archive exists; bytes=299007
+Native archive extracted into independent checkpoint D:\Project\SYNCHRONEX\Checkpoints\Archive_Restore_Verified\SYNCHRONEX_Restore.project
+All 15 required key project objects present in archive extraction
+CATEGORY Offline Help
+CATEGORY Build
+------ Build started: Application: Device.Application ------- |  | None
+Typify code... |  | None
+Compile complete -- 0 errors, 0 warnings |  | None
+CATEGORY Additional code checks
+Additional code checks ... |  | None
+Additional code checks complete -- 0 errors |  | None
+RESTORED ARCHIVE NATIVE BUILD RETURNED AND SAVED; no runtime login

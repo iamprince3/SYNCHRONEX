@@ -1,0 +1,64 @@
+id,phase,scenario,description,source_tag,expected,actual,executed,native_verdict,independent_observation_check,status
+T01,10,Stopped initialization,Valid model configuration,GVL_SYNCHRONEX.xInitValid,true,TRUE,True,True,True,PASS
+T02,10,Stopped initialization,24-load full requested demand,GVL_SYNCHRONEX.rDemandTotal,186 ± 0.001,REAL#186,True,True,True,PASS
+T03,10,Stopped initialization,Default preferred source selection,GVL_SYNCHRONEX.rSourceId,1 ± 0.001,REAL#0,True,False,False,FAIL
+T04,10,Stopped initialization,No delivery while stopped,GVL_SYNCHRONEX.rPTotal,0 ± 0.001,REAL#0,True,True,True,PASS
+T05,10,Stopped initialization,Run permit disabled,GVL_SYNCHRONEX.xRunPermit,false,FALSE,True,True,True,PASS
+T06,10,Stopped initialization,No served virtual loads,GVL_SYNCHRONEX.rLoadServedCount,0 ± 0.001,REAL#0,True,True,True,PASS
+T07,30,Nominal automatic run,Auto run permission,GVL_SYNCHRONEX.xRunPermit,true,TRUE,True,True,True,PASS
+T08,30,Nominal automatic run,Greedy allocation under 100 kW source and bank caps,GVL_SYNCHRONEX.rPTotal,92 ± 0.001,REAL#0,True,False,False,FAIL
+T09,30,Nominal automatic run,Reactive power Q=.75P,GVL_SYNCHRONEX.rQTotal,69 ± 0.001,REAL#0,True,False,False,FAIL
+T10,30,Nominal automatic run,Apparent power S=1.25P,GVL_SYNCHRONEX.rSTotal,115 ± 0.001,REAL#0,True,False,False,FAIL
+T11,30,Nominal automatic run,Overall power factor,GVL_SYNCHRONEX.rPFTotal,0.8 ± 0.001,REAL#0,True,False,False,FAIL
+T12,30,Nominal automatic run,Bank A line current at 55 kVA,GVL_SYNCHRONEX.rIA,79.38566201500001 ± 0.015,REAL#0,True,False,False,FAIL
+T13,30,Nominal automatic run,Aggregate line current,GVL_SYNCHRONEX.rISource,165.988202395 ± 0.02,REAL#0,True,False,False,FAIL
+T14,30,Nominal automatic run,Individually served load count,GVL_SYNCHRONEX.rLoadServedCount,16 ± 0.001,REAL#0,True,False,False,FAIL
+T15,30,Nominal automatic run,All six critical loads served,GVL_SYNCHRONEX.rServicePctCritical,100 ± 0.02,REAL#0,True,False,False,FAIL
+T16,30,Nominal automatic run,Residual selected-source active-power budget,GVL_SYNCHRONEX.rRemainingP,8 ± 0.001,REAL#0,True,False,False,FAIL
+T17,30,Nominal automatic run,Positive native energy integration,GVL_SYNCHRONEX.rEnergyTotal,> 0.0001,REAL#0,True,False,False,FAIL
+T18,40,Primary source unavailable,Secondary virtual supply selection,GVL_SYNCHRONEX.rSourceId,2 ± 0.001,REAL#0,True,False,False,FAIL
+T19,40,Primary source unavailable,70 kW source greedy delivered power,GVL_SYNCHRONEX.rPTotal,65 ± 0.001,REAL#0,True,False,False,FAIL
+T20,40,Primary source unavailable,13 independently served loads,GVL_SYNCHRONEX.rLoadServedCount,13 ± 0.001,REAL#0,True,False,False,FAIL
+T21,40,Primary source unavailable,Primary not selected,GVL_SYNCHRONEX.xSel1,false,FALSE,True,True,True,PASS
+T22,40,Primary source unavailable,Secondary selected,GVL_SYNCHRONEX.xSel2,true,FALSE,True,False,False,FAIL
+T23,50,Secondary source unavailable,Tertiary virtual supply selection,GVL_SYNCHRONEX.rSourceId,3 ± 0.001,REAL#0,True,False,False,FAIL
+T24,50,Secondary source unavailable,40 kW source greedy delivered power,GVL_SYNCHRONEX.rPTotal,36 ± 0.001,REAL#0,True,False,False,FAIL
+T25,50,Secondary source unavailable,9 served loads,GVL_SYNCHRONEX.rLoadServedCount,9 ± 0.001,REAL#0,True,False,False,FAIL
+T26,50,Secondary source unavailable,Critical load continuity,GVL_SYNCHRONEX.rServicePctCritical,100 ± 0.02,REAL#0,True,False,False,FAIL
+T27,50,Secondary source unavailable,Residual tertiary budget,GVL_SYNCHRONEX.rRemainingP,4 ± 0.001,REAL#0,True,False,False,FAIL
+T28,60,All virtual sources unavailable,No selected virtual source,GVL_SYNCHRONEX.xNoSource,true,TRUE,True,True,True,PASS
+T29,60,All virtual sources unavailable,No phantom real power,GVL_SYNCHRONEX.rPTotal,0 ± 0.001,REAL#0,True,True,True,PASS
+T30,60,All virtual sources unavailable,All virtual feedback off,GVL_SYNCHRONEX.rLoadServedCount,0 ± 0.001,REAL#0,True,True,True,PASS
+T31,60,All virtual sources unavailable,No-source alarm active,GVL_SYNCHRONEX.xAlarmNoSource,true,TRUE,True,True,True,PASS
+T32,60,All virtual sources unavailable,Critical production service unavailable,GVL_SYNCHRONEX.rServicePctCritical,0 ± 0.001,REAL#0,True,True,True,PASS
+T33,70,Tertiary source restoration,Recovered tertiary delivered load,GVL_SYNCHRONEX.rPTotal,36 ± 0.001,REAL#0,True,False,False,FAIL
+T34,70,Tertiary source restoration,Run request retained during temporary modeled source loss,GVL_SYNCHRONEX.xRunLatch,true,TRUE,True,True,True,PASS
+T35,80,Bank A transformer unavailable,A-bank delivery zero,GVL_SYNCHRONEX.rPA,0 ± 0.001,REAL#0,True,True,True,PASS
+T36,80,Bank A transformer unavailable,B-bank apparent limit independently respected,GVL_SYNCHRONEX.rPB,48 ± 0.001,REAL#0,True,False,False,FAIL
+T37,80,Bank A transformer unavailable,One-bank degradation,GVL_SYNCHRONEX.xDistDegraded,true,TRUE,True,True,True,PASS
+T38,90,Bank B transformer unavailable,B-bank delivery zero,GVL_SYNCHRONEX.rPB,0 ± 0.001,REAL#0,True,True,True,PASS
+T39,90,Bank B transformer unavailable,A-bank apparent limit independently respected,GVL_SYNCHRONEX.rPA,44 ± 0.001,REAL#0,True,False,False,FAIL
+T40,100,Individual motor failure,Faulted virtual cooling fan has no feedback,GVL_SYNCHRONEX.xFeedbackB04,false,FALSE,True,True,True,PASS
+T41,100,Individual motor failure,Motor discrepancy advisory active,GVL_SYNCHRONEX.xAlarmMotor,true,TRUE,True,True,True,PASS
+T42,100,Individual motor failure,Faulted load removed from allocation,GVL_SYNCHRONEX.rPTotal,86.5 ± 0.001,REAL#0,True,False,False,FAIL
+T43,110,STOP dominates START,Stop immediately prevents actual delivery,GVL_SYNCHRONEX.rPTotal,0 ± 0.001,REAL#0,True,True,True,PASS
+T44,110,STOP dominates START,STOP dominates simultaneous START,GVL_SYNCHRONEX.xRunLatch,false,FALSE,True,True,True,PASS
+T45,120,Manual mode transition,Exclusive manual mode,GVL_SYNCHRONEX.xModeManual,true,TRUE,True,True,True,PASS
+T46,120,Manual mode transition,Transition requires new start,GVL_SYNCHRONEX.xRunPermit,false,FALSE,True,True,True,PASS
+T47,130,Manual two-load operation,Only A01 and B01 requested/delivered,GVL_SYNCHRONEX.rPTotal,4.5 ± 0.001,REAL#0,True,False,False,FAIL
+T48,130,Manual two-load operation,Exactly two actual modeled loads,GVL_SYNCHRONEX.rLoadServedCount,2 ± 0.001,REAL#0,True,False,False,FAIL
+T49,130,Manual two-load operation,No unmet requested channels,GVL_SYNCHRONEX.rLoadShedCount,0 ± 0.001,REAL#2,True,False,False,FAIL
+T50,130,Manual two-load operation,All requested critical service,GVL_SYNCHRONEX.rServicePctCritical,100 ± 0.02,REAL#0,True,False,False,FAIL
+T51,135,Native energy identity,Measured kWh increment minus P × actual scan delta × configured cycle duration,rEnergyError,0 ± 0.00002,REAL#0,True,True,True,PASS
+T52,140,Invalid voltage injection,Measurement invalidity latches model fault,GVL_SYNCHRONEX.xFaultLatched,true,TRUE,True,True,True,PASS
+T53,140,Invalid voltage injection,Invalid measurements prevent actual delivery,GVL_SYNCHRONEX.rPTotal,0 ± 0.001,REAL#0,True,True,True,PASS
+T54,140,Invalid voltage injection,Invalid measurement alarm active,GVL_SYNCHRONEX.xAlarmMeasurement,true,TRUE,True,True,True,PASS
+T55,150,Fault cleared and stopped reset,Reset after clear and stopped condition,GVL_SYNCHRONEX.xFaultLatched,false,FALSE,True,True,True,PASS
+T56,150,Fault cleared and stopped reset,Reset cannot restart the model,GVL_SYNCHRONEX.xRunLatch,false,FALSE,True,True,True,PASS
+T57,170,Maintenance start inhibited,Exclusive maintenance mode,GVL_SYNCHRONEX.xModeMaintenance,true,TRUE,True,True,True,PASS
+T58,170,Maintenance start inhibited,Maintenance rejects START,GVL_SYNCHRONEX.xRunLatch,false,FALSE,True,True,True,PASS
+T59,170,Maintenance start inhibited,No virtual electrical load in maintenance,GVL_SYNCHRONEX.rPTotal,0 ± 0.001,REAL#0,True,True,True,PASS
+T60,180,Restore stopped defaults,Automatic mode restored,GVL_SYNCHRONEX.xModeAuto,true,TRUE,True,True,True,PASS
+T61,180,Restore stopped defaults,Stopped reset clears metered energy,GVL_SYNCHRONEX.rEnergyTotal,0 ± 0.001,REAL#0,True,True,True,PASS
+T62,180,Restore stopped defaults,All default load requests restored,GVL_SYNCHRONEX.rDemandTotal,186 ± 0.001,REAL#186,True,True,True,PASS
+T63,180,Restore stopped defaults,Preferred virtual source restored,GVL_SYNCHRONEX.rSourceId,1 ± 0.001,REAL#0,True,False,False,FAIL

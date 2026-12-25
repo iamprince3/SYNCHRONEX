@@ -1,0 +1,90 @@
+Verified built-in isolated simulation mode on Device
+Native application state run
+Harness default xTestEnable=FALSE verified
+Actual phase REAL#10 executed=REAL#0 pass=REAL#0 fail=REAL#0
+Actual phase REAL#20 executed=REAL#6 pass=REAL#5 fail=REAL#1
+Actual phase REAL#30 executed=REAL#6 pass=REAL#5 fail=REAL#1
+Actual phase REAL#40 executed=REAL#17 pass=REAL#6 fail=REAL#11
+Actual phase REAL#50 executed=REAL#22 pass=REAL#7 fail=REAL#15
+Actual phase REAL#60 executed=REAL#27 pass=REAL#7 fail=REAL#20
+Actual phase REAL#70 executed=REAL#32 pass=REAL#12 fail=REAL#20
+Actual phase REAL#80 executed=REAL#34 pass=REAL#13 fail=REAL#21
+Actual phase REAL#90 executed=REAL#37 pass=REAL#15 fail=REAL#22
+Actual phase REAL#100 executed=REAL#39 pass=REAL#16 fail=REAL#23
+Actual phase REAL#110 executed=REAL#42 pass=REAL#18 fail=REAL#24
+Actual phase REAL#120 executed=REAL#44 pass=REAL#20 fail=REAL#24
+Actual phase REAL#130 executed=REAL#46 pass=REAL#22 fail=REAL#24
+Actual phase REAL#135 executed=REAL#50 pass=REAL#22 fail=REAL#28
+Actual phase REAL#140 executed=REAL#51 pass=REAL#23 fail=REAL#28
+Actual phase REAL#150 executed=REAL#54 pass=REAL#26 fail=REAL#28
+Actual phase REAL#160 executed=REAL#56 pass=REAL#28 fail=REAL#28
+Actual phase REAL#170 executed=REAL#56 pass=REAL#28 fail=REAL#28
+Actual phase REAL#180 executed=REAL#59 pass=REAL#31 fail=REAL#28
+Actual phase REAL#999 executed=REAL#63 pass=REAL#34 fail=REAL#29
+Native LD harness complete flag: True
+PASS T01 true observed TRUE
+PASS T02 186 ± 0.001 observed REAL#186
+FAIL T03 1 ± 0.001 observed REAL#0
+PASS T04 0 ± 0.001 observed REAL#0
+PASS T05 false observed FALSE
+PASS T06 0 ± 0.001 observed REAL#0
+PASS T07 true observed TRUE
+FAIL T08 92 ± 0.001 observed REAL#0
+FAIL T09 69 ± 0.001 observed REAL#0
+FAIL T10 115 ± 0.001 observed REAL#0
+FAIL T11 0.8 ± 0.001 observed REAL#0
+FAIL T12 79.38566201500001 ± 0.015 observed REAL#0
+FAIL T13 165.988202395 ± 0.02 observed REAL#0
+FAIL T14 16 ± 0.001 observed REAL#0
+FAIL T15 100 ± 0.02 observed REAL#0
+FAIL T16 8 ± 0.001 observed REAL#0
+FAIL T17 > 0.0001 observed REAL#0
+FAIL T18 2 ± 0.001 observed REAL#0
+FAIL T19 65 ± 0.001 observed REAL#0
+FAIL T20 13 ± 0.001 observed REAL#0
+PASS T21 false observed FALSE
+FAIL T22 true observed FALSE
+FAIL T23 3 ± 0.001 observed REAL#0
+FAIL T24 36 ± 0.001 observed REAL#0
+FAIL T25 9 ± 0.001 observed REAL#0
+FAIL T26 100 ± 0.02 observed REAL#0
+FAIL T27 4 ± 0.001 observed REAL#0
+PASS T28 true observed TRUE
+PASS T29 0 ± 0.001 observed REAL#0
+PASS T30 0 ± 0.001 observed REAL#0
+PASS T31 true observed TRUE
+PASS T32 0 ± 0.001 observed REAL#0
+FAIL T33 36 ± 0.001 observed REAL#0
+PASS T34 true observed TRUE
+PASS T35 0 ± 0.001 observed REAL#0
+FAIL T36 48 ± 0.001 observed REAL#0
+PASS T37 true observed TRUE
+PASS T38 0 ± 0.001 observed REAL#0
+FAIL T39 44 ± 0.001 observed REAL#0
+PASS T40 false observed FALSE
+PASS T41 true observed TRUE
+FAIL T42 86.5 ± 0.001 observed REAL#0
+PASS T43 0 ± 0.001 observed REAL#0
+PASS T44 false observed FALSE
+PASS T45 true observed TRUE
+PASS T46 false observed FALSE
+FAIL T47 4.5 ± 0.001 observed REAL#0
+FAIL T48 2 ± 0.001 observed REAL#0
+FAIL T49 0 ± 0.001 observed REAL#2
+FAIL T50 100 ± 0.02 observed REAL#0
+PASS T51 0 ± 0.00002 observed REAL#0
+PASS T52 true observed TRUE
+PASS T53 0 ± 0.001 observed REAL#0
+PASS T54 true observed TRUE
+PASS T55 false observed FALSE
+PASS T56 false observed FALSE
+PASS T57 true observed TRUE
+PASS T58 false observed FALSE
+PASS T59 0 ± 0.001 observed REAL#0
+PASS T60 true observed TRUE
+PASS T61 0 ± 0.001 observed REAL#0
+PASS T62 186 ± 0.001 observed REAL#186
+FAIL T63 1 ± 0.001 observed REAL#0
+ACTUAL SUMMARY {'native_completion': True, 'elapsed_wall_seconds': 37.442999999999998, 'observation_passes': 34, 'actual_counts': {'executed': 63, 'failed': 29, 'passed': 34}, 'not_executed': 0, 'total_assertions': 63, 'observation_failures': 29, 'restored_stopped': True, 'acceptance_pass': False}
+Native simulation STOPPED
+Native simulation logged out

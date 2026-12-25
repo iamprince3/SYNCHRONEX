@@ -1,0 +1,14 @@
+Imported 20 native LD acceptance POUs with 19 timed phases
+Native acceptance task calls ['PRG_Acceptance', 'PRG_TestPhase_10', 'PRG_TestPhase_20', 'PRG_TestPhase_30', 'PRG_TestPhase_40', 'PRG_TestPhase_50', 'PRG_TestPhase_60', 'PRG_TestPhase_70', 'PRG_TestPhase_80', 'PRG_TestPhase_90', 'PRG_TestPhase_100', 'PRG_TestPhase_110', 'PRG_TestPhase_120', 'PRG_TestPhase_130', 'PRG_TestPhase_135', 'PRG_TestPhase_140', 'PRG_TestPhase_150', 'PRG_TestPhase_160', 'PRG_TestPhase_170', 'PRG_TestPhase_180']
+SAVED TEST-INTEGRATED NATIVE PROJECT BEFORE BUILD
+Native acceptance actual PLCopen roundtrip saved
+CATEGORY Offline Help
+No Offline Help installed |  | None
+CATEGORY Build
+------ Build started: Application: Device.Application ------- |  | None
+Typify code... |  | None
+Compile complete -- 0 errors, 0 warnings |  | None
+CATEGORY Additional code checks
+Additional code checks ... |  | None
+Additional code checks complete -- 0 errors |  | None
+NATIVE ACCEPTANCE BUILD RETURNED AND SAVED

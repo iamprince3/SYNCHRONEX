@@ -1,0 +1,2 @@
+# Preserve exact source/evidence bytes across clone and archive download.
+* -text

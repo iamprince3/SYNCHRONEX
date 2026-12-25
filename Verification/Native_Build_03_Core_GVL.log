@@ -1,0 +1,18 @@
+BASE TARGET (4096, '0000 0004', '3.5.22.50')
+LEGACY IoStandard, 3.5.22.0 (System)
+CURRENT IoStandard, 3.5.22.0 (System)
+IMPORTED ALL 15 FUNCTIONAL MODULES
+ACTUAL NATIVE INTERVAL 100 ms
+PLANNED MAIN TASK CALL ORDER ['PLC_PRG', 'PRG_M01_Initialization', 'PRG_M02_Operating_Mode', 'PRG_M03_Virtual_Sources', 'PRG_M04_Transformer_Monitoring', 'PRG_M05_Distribution', 'PRG_M06_Demand', 'PRG_M07_Priority_Allocation', 'PRG_M08_Motor_Feedback', 'PRG_M09_Voltage_Current', 'PRG_M10_Power_Factor', 'PRG_M11_Energy', 'PRG_M12_Faults', 'PRG_M13_Alarms', 'PRG_M14_Production', 'PRG_M15_HMI_Diagnostics']
+SAVED NATIVE CORE BEFORE BUILD
+ACTUAL NATIVE CORE ROUNDTRIP EXPORT SAVED
+CATEGORY Offline Help
+No Offline Help installed |  | None
+CATEGORY Build
+------ Build started: Application: Device.Application ------- |  | None
+Typify code... |  | None
+Compile complete -- 0 errors, 0 warnings |  | None
+CATEGORY Additional code checks
+Additional code checks ... |  | None
+Additional code checks complete -- 0 errors |  | None
+NATIVE CORE BUILD RETURNED AND SAVED

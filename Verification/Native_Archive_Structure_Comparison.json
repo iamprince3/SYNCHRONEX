@@ -1,0 +1,17 @@
+{
+  "NativeRestoreBuild": "0 errors, 0 warnings",
+  "ApplicationLDNetworkMarkers": 963.0,
+  "CentralLDNetworkMarkers": 1,
+  "NonblankApplicationTitles": 963.0,
+  "STBodies": 0.0,
+  "IdenticalCoreLDBodies": 16,
+  "IdenticalCoreDeclarations": 16,
+  "NativeHMIScreens": 10,
+  "NativeHMIElements": 403.0,
+  "NativeHMIElementListsIdentical": 10,
+  "AlarmTriggers": 9,
+  "AlarmTriggersMatch": true,
+  "TraceChannels": 10,
+  "TraceChannelsMatch": true,
+  "RestoredWebVisuSetting": "VISU_Main"
+}

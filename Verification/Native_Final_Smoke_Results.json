@@ -1,0 +1,121 @@
+{
+  "checks": [
+    {
+      "expected": false, 
+      "tag": "xRunLatch", 
+      "observed": "FALSE", 
+      "id": "S01", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 0, 
+      "tag": "rPTotal", 
+      "observed": "REAL#0", 
+      "id": "S02", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 1, 
+      "tag": "rSourceId", 
+      "observed": "REAL#1", 
+      "id": "S03", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 92, 
+      "tag": "rPTotal", 
+      "observed": "REAL#92", 
+      "id": "S04", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 115, 
+      "tag": "rSTotal", 
+      "observed": "REAL#115", 
+      "id": "S05", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 0.80000000000000004, 
+      "tag": "rPFTotal", 
+      "observed": "REAL#0.8", 
+      "id": "S06", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 2, 
+      "tag": "rSourceId", 
+      "observed": "REAL#2", 
+      "id": "S07", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 65, 
+      "tag": "rPTotal", 
+      "observed": "REAL#65", 
+      "id": "S08", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 0, 
+      "tag": "rPTotal", 
+      "observed": "REAL#0", 
+      "id": "S09", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": true, 
+      "tag": "xAlarmNoSource", 
+      "observed": "TRUE", 
+      "id": "S10", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": true, 
+      "tag": "xAlarmAny", 
+      "observed": "TRUE", 
+      "id": "S11", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 1, 
+      "tag": "rSourceId", 
+      "observed": "REAL#1", 
+      "id": "S12", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": 0, 
+      "tag": "rPTotal", 
+      "observed": "REAL#0", 
+      "id": "S13", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": false, 
+      "tag": "xRunLatch", 
+      "observed": "FALSE", 
+      "id": "S14", 
+      "status": "PASS"
+    }, 
+    {
+      "expected": false, 
+      "tag": "xAlarmNoSource", 
+      "observed": "FALSE", 
+      "id": "S15", 
+      "status": "PASS"
+    }
+  ], 
+  "summary": {
+    "native_webvisu_browser_runtime_verified": false, 
+    "failed": 0, 
+    "passed": 15, 
+    "isolated_native_simulation": true, 
+    "trace_limitation": "", 
+    "alarm_trigger_readback_verified": true, 
+    "native_trace_record_captured": true, 
+    "alarm_manager_historical_storage_verified": false, 
+    "checks": 15, 
+    "disabled_test_harness_at_start": true
+  }
+}

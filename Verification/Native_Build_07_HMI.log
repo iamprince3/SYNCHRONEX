@@ -1,0 +1,385 @@
+NATIVE BINDING MODEL READY -> GVL_SYNCHRONEX.xReady
+NATIVE BINDING RUN PERMIT -> GVL_SYNCHRONEX.xRunPermit
+NATIVE BINDING PRODUCTION AVAILABLE -> GVL_SYNCHRONEX.xProductionRun
+NATIVE BINDING MODEL FAULT LATCHED -> GVL_SYNCHRONEX.xFaultLatched
+NATIVE BINDING Source ID: %.0f -> GVL_SYNCHRONEX.rSourceId
+NATIVE BINDING Mode code: %.0f -> GVL_SYNCHRONEX.rModeCode
+NATIVE BINDING Source capacity: %.1f kW -> GVL_SYNCHRONEX.rSourceCap
+NATIVE BINDING Delivered: %.1f kW -> GVL_SYNCHRONEX.rPTotal
+NATIVE BINDING Requested: %.1f kW -> GVL_SYNCHRONEX.rDemandTotal
+NATIVE BINDING Unmet: %.1f kW -> GVL_SYNCHRONEX.rShedKW
+NATIVE BINDING Apparent load: %.1f kVA -> GVL_SYNCHRONEX.rSTotal
+NATIVE BINDING Power factor: %.3f -> GVL_SYNCHRONEX.rPFTotal
+NATIVE BINDING Critical service: %.1f %% -> GVL_SYNCHRONEX.rServicePctCritical
+NATIVE BINDING Overall service: %.1f %% -> GVL_SYNCHRONEX.rServicePctOverall
+NATIVE BINDING Active alarms: %.0f -> GVL_SYNCHRONEX.rAlarmCount
+NATIVE BINDING Energy: %.3f kWh -> GVL_SYNCHRONEX.rEnergyTotal
+NATIVE BINDING AUTO -> GVL_SYNCHRONEX.xModeAuto
+NATIVE BINDING MANUAL -> GVL_SYNCHRONEX.xModeManual
+NATIVE BINDING MAINTENANCE -> GVL_SYNCHRONEX.xModeMaintenance
+NATIVE BINDING HEARTBEAT -> GVL_SYNCHRONEX.xHeartbeat
+NATIVE WRITE-VARIABLE CONTROL START -> GVL_SYNCHRONEX.xStart
+NATIVE WRITE-VARIABLE CONTROL STOP -> GVL_SYNCHRONEX.xStop
+NATIVE WRITE-VARIABLE CONTROL RESET -> GVL_SYNCHRONEX.xReset
+NATIVE WRITE-VARIABLE CONTROL ACK -> GVL_SYNCHRONEX.xAck
+NATIVE WRITE-VARIABLE CONTROL ENERGY RESET -> GVL_SYNCHRONEX.xEnergyReset
+NATIVE WRITE-VARIABLE CONTROL TOGGLE MANUAL MODE -> GVL_SYNCHRONEX.xManual
+NATIVE WRITE-VARIABLE CONTROL TOGGLE MAINTENANCE MODE -> GVL_SYNCHRONEX.xMaintenance
+NATIVE SCREEN VISU_Main ELEMENT COUNT 40
+NATIVE BINDING SOURCE 1 SELECTED -> GVL_SYNCHRONEX.xSel1
+NATIVE BINDING Rated %.1f kW -> GVL_SYNCHRONEX.rSource1Rated
+NATIVE BINDING  -> GVL_SYNCHRONEX.xSel1
+NATIVE BINDING SOURCE 2 SELECTED -> GVL_SYNCHRONEX.xSel2
+NATIVE BINDING Rated %.1f kW -> GVL_SYNCHRONEX.rSource2Rated
+NATIVE BINDING  -> GVL_SYNCHRONEX.xSel2
+NATIVE BINDING SOURCE 3 SELECTED -> GVL_SYNCHRONEX.xSel3
+NATIVE BINDING Rated %.1f kW -> GVL_SYNCHRONEX.rSource3Rated
+NATIVE BINDING  -> GVL_SYNCHRONEX.xSel3
+NATIVE BINDING  -> GVL_SYNCHRONEX.xSourceAvailable
+NATIVE BINDING Selected capacity: %.1f kW -> GVL_SYNCHRONEX.rSourceCap
+NATIVE BINDING  -> GVL_SYNCHRONEX.xBusAStatus
+NATIVE BINDING  -> GVL_SYNCHRONEX.xBusBStatus
+NATIVE BINDING TRANSFORMER A / BUS A -> GVL_SYNCHRONEX.xBusAStatus
+NATIVE BINDING TRANSFORMER B / BUS B -> GVL_SYNCHRONEX.xBusBStatus
+NATIVE BINDING P %.1f kW -> GVL_SYNCHRONEX.rPA
+NATIVE BINDING I %.1f A -> GVL_SYNCHRONEX.rIA
+NATIVE BINDING P %.1f kW -> GVL_SYNCHRONEX.rPB
+NATIVE BINDING I %.1f A -> GVL_SYNCHRONEX.rIB
+NATIVE BINDING V %.0f V -> GVL_SYNCHRONEX.rVA
+NATIVE BINDING S %.1f kVA -> GVL_SYNCHRONEX.rSA
+NATIVE BINDING V %.0f V -> GVL_SYNCHRONEX.rVB
+NATIVE BINDING S %.1f kVA -> GVL_SYNCHRONEX.rSB
+NATIVE SCREEN VISU_SingleLine ELEMENT COUNT 36
+NATIVE BINDING AVAILABLE -> GVL_SYNCHRONEX.xSource1Avail
+NATIVE BINDING SELECTED -> GVL_SYNCHRONEX.xSel1
+NATIVE BINDING Rated capacity: %.1f kW -> GVL_SYNCHRONEX.rSource1Rated
+NATIVE BINDING DISABLED / INJECTION -> GVL_SYNCHRONEX.xDisableS1
+NATIVE BINDING AVAILABLE -> GVL_SYNCHRONEX.xSource2Avail
+NATIVE BINDING SELECTED -> GVL_SYNCHRONEX.xSel2
+NATIVE BINDING Rated capacity: %.1f kW -> GVL_SYNCHRONEX.rSource2Rated
+NATIVE BINDING DISABLED / INJECTION -> GVL_SYNCHRONEX.xDisableS2
+NATIVE BINDING AVAILABLE -> GVL_SYNCHRONEX.xSource3Avail
+NATIVE BINDING SELECTED -> GVL_SYNCHRONEX.xSel3
+NATIVE BINDING Rated capacity: %.1f kW -> GVL_SYNCHRONEX.rSource3Rated
+NATIVE BINDING DISABLED / INJECTION -> GVL_SYNCHRONEX.xDisableS3
+NATIVE BINDING Selected ID: %.0f -> GVL_SYNCHRONEX.rSourceId
+NATIVE BINDING Available: %.1f kW -> GVL_SYNCHRONEX.rSourceCap
+NATIVE BINDING Load utilization: %.1f %% -> GVL_SYNCHRONEX.rSourceUtilPct
+NATIVE WRITE-VARIABLE CONTROL TOGGLE SIM SOURCE 1 -> GVL_SYNCHRONEX.xDisableS1
+NATIVE WRITE-VARIABLE CONTROL TOGGLE SIM SOURCE 2 -> GVL_SYNCHRONEX.xDisableS2
+NATIVE WRITE-VARIABLE CONTROL TOGGLE SIM SOURCE 3 -> GVL_SYNCHRONEX.xDisableS3
+NATIVE SCREEN VISU_Sources ELEMENT COUNT 34
+NATIVE BINDING AVAILABLE -> GVL_SYNCHRONEX.xT1Avail
+NATIVE BINDING HIGH LOADING -> GVL_SYNCHRONEX.xOverT1
+NATIVE BINDING Nominal: %.1f kVA -> GVL_SYNCHRONEX.rT1Rated
+NATIVE BINDING Actual: %.1f kVA -> GVL_SYNCHRONEX.rSA
+NATIVE BINDING Headroom: %.1f kVA -> GVL_SYNCHRONEX.rT1Headroom
+NATIVE BINDING Loading: %.1f %% -> GVL_SYNCHRONEX.rT1UtilPct
+NATIVE BINDING Model temperature: %.1f C -> GVL_SYNCHRONEX.rT1TemperatureC
+NATIVE BINDING Delivered: %.1f kW -> GVL_SYNCHRONEX.rPA
+NATIVE BINDING Reactive: %.1f kvar -> GVL_SYNCHRONEX.rQA
+NATIVE BINDING Line current: %.1f A -> GVL_SYNCHRONEX.rIA
+NATIVE BINDING AVAILABLE -> GVL_SYNCHRONEX.xT2Avail
+NATIVE BINDING HIGH LOADING -> GVL_SYNCHRONEX.xOverT2
+NATIVE BINDING Nominal: %.1f kVA -> GVL_SYNCHRONEX.rT2Rated
+NATIVE BINDING Actual: %.1f kVA -> GVL_SYNCHRONEX.rSB
+NATIVE BINDING Headroom: %.1f kVA -> GVL_SYNCHRONEX.rT2Headroom
+NATIVE BINDING Loading: %.1f %% -> GVL_SYNCHRONEX.rT2UtilPct
+NATIVE BINDING Model temperature: %.1f C -> GVL_SYNCHRONEX.rT2TemperatureC
+NATIVE BINDING Delivered: %.1f kW -> GVL_SYNCHRONEX.rPB
+NATIVE BINDING Reactive: %.1f kvar -> GVL_SYNCHRONEX.rQB
+NATIVE BINDING Line current: %.1f A -> GVL_SYNCHRONEX.rIB
+NATIVE WRITE-VARIABLE CONTROL TOGGLE SIM TRANSFORMER 1 -> GVL_SYNCHRONEX.xDisableT1
+NATIVE WRITE-VARIABLE CONTROL TOGGLE SIM TRANSFORMER 2 -> GVL_SYNCHRONEX.xDisableT2
+NATIVE SCREEN VISU_Transformers ELEMENT COUNT 37
+NATIVE WRITE-VARIABLE CONTROL A01 P1 Control UPS -> GVL_SYNCHRONEX.xReqA01
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA01
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA01
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA01
+NATIVE WRITE-VARIABLE CONTROL A02 P1 Instrumentation -> GVL_SYNCHRONEX.xReqA02
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA02
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA02
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA02
+NATIVE WRITE-VARIABLE CONTROL A03 P1 Cooling circulation -> GVL_SYNCHRONEX.xReqA03
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA03
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA03
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA03
+NATIVE WRITE-VARIABLE CONTROL A04 P2 Ventilation -> GVL_SYNCHRONEX.xReqA04
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA04
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA04
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA04
+NATIVE WRITE-VARIABLE CONTROL A05 P2 Pump A -> GVL_SYNCHRONEX.xReqA05
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA05
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA05
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA05
+NATIVE WRITE-VARIABLE CONTROL A06 P2 Mixing auxiliary -> GVL_SYNCHRONEX.xReqA06
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA06
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA06
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA06
+NATIVE WRITE-VARIABLE CONTROL A07 P2 Processing conveyor -> GVL_SYNCHRONEX.xReqA07
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA07
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA07
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA07
+NATIVE WRITE-VARIABLE CONTROL A08 P3 HVAC A -> GVL_SYNCHRONEX.xReqA08
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA08
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA08
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA08
+NATIVE WRITE-VARIABLE CONTROL A09 P3 Extra lighting -> GVL_SYNCHRONEX.xReqA09
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA09
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA09
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA09
+NATIVE WRITE-VARIABLE CONTROL A10 P3 Secondary blower -> GVL_SYNCHRONEX.xReqA10
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA10
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA10
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA10
+NATIVE WRITE-VARIABLE CONTROL A11 P3 Noncritical compressor -> GVL_SYNCHRONEX.xReqA11
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA11
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA11
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA11
+NATIVE WRITE-VARIABLE CONTROL A12 P3 Spare process load -> GVL_SYNCHRONEX.xReqA12
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandA12
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualA12
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackA12
+NATIVE WRITE-VARIABLE CONTROL B01 P1 Communications -> GVL_SYNCHRONEX.xReqB01
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB01
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB01
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB01
+NATIVE WRITE-VARIABLE CONTROL B02 P1 Utility sensors -> GVL_SYNCHRONEX.xReqB02
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB02
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB02
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB02
+NATIVE WRITE-VARIABLE CONTROL B03 P1 Critical process auxiliary -> GVL_SYNCHRONEX.xReqB03
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB03
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB03
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB03
+NATIVE WRITE-VARIABLE CONTROL B04 P2 Cooling fan -> GVL_SYNCHRONEX.xReqB04
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB04
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB04
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB04
+NATIVE WRITE-VARIABLE CONTROL B05 P2 Pump B -> GVL_SYNCHRONEX.xReqB05
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB05
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB05
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB05
+NATIVE WRITE-VARIABLE CONTROL B06 P2 Transfer motor -> GVL_SYNCHRONEX.xReqB06
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB06
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB06
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB06
+NATIVE WRITE-VARIABLE CONTROL B07 P2 Process support -> GVL_SYNCHRONEX.xReqB07
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB07
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB07
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB07
+NATIVE WRITE-VARIABLE CONTROL B08 P3 HVAC B -> GVL_SYNCHRONEX.xReqB08
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB08
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB08
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB08
+NATIVE WRITE-VARIABLE CONTROL B09 P3 Secondary lighting -> GVL_SYNCHRONEX.xReqB09
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB09
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB09
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB09
+NATIVE WRITE-VARIABLE CONTROL B10 P3 Auxiliary fan -> GVL_SYNCHRONEX.xReqB10
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB10
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB10
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB10
+NATIVE WRITE-VARIABLE CONTROL B11 P3 Spare pump -> GVL_SYNCHRONEX.xReqB11
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB11
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB11
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB11
+NATIVE WRITE-VARIABLE CONTROL B12 P3 Secondary workstation -> GVL_SYNCHRONEX.xReqB12
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rDemandB12
+NATIVE BINDING %.1f kW -> GVL_SYNCHRONEX.rActualB12
+NATIVE BINDING ON / OFF -> GVL_SYNCHRONEX.xFeedbackB12
+NATIVE SCREEN VISU_Loads ELEMENT COUNT 111
+NATIVE BINDING ALLOCATED -> GVL_SYNCHRONEX.xAllocationB04
+NATIVE BINDING FEEDBACK -> GVL_SYNCHRONEX.xFeedbackB04
+NATIVE BINDING Demand: %.1f kW -> GVL_SYNCHRONEX.rDemandB04
+NATIVE BINDING Actual: %.1f kW -> GVL_SYNCHRONEX.rActualB04
+NATIVE WRITE-VARIABLE CONTROL SIM MOTOR FAULT -> GVL_SYNCHRONEX.xMotorFaultA
+NATIVE BINDING MOTOR INJECTION / UNAVAILABLE -> GVL_SYNCHRONEX.xMotorFaultA
+NATIVE BINDING ALLOCATED -> GVL_SYNCHRONEX.xAllocationA05
+NATIVE BINDING FEEDBACK -> GVL_SYNCHRONEX.xFeedbackA05
+NATIVE BINDING Demand: %.1f kW -> GVL_SYNCHRONEX.rDemandA05
+NATIVE BINDING Actual: %.1f kW -> GVL_SYNCHRONEX.rActualA05
+NATIVE WRITE-VARIABLE CONTROL SIM MOTOR FAULT -> GVL_SYNCHRONEX.xMotorFaultB
+NATIVE BINDING MOTOR INJECTION / UNAVAILABLE -> GVL_SYNCHRONEX.xMotorFaultB
+NATIVE BINDING ALLOCATED -> GVL_SYNCHRONEX.xAllocationB05
+NATIVE BINDING FEEDBACK -> GVL_SYNCHRONEX.xFeedbackB05
+NATIVE BINDING Demand: %.1f kW -> GVL_SYNCHRONEX.rDemandB05
+NATIVE BINDING Actual: %.1f kW -> GVL_SYNCHRONEX.rActualB05
+NATIVE WRITE-VARIABLE CONTROL SIM MOTOR FAULT -> GVL_SYNCHRONEX.xMotorFaultC
+NATIVE BINDING MOTOR INJECTION / UNAVAILABLE -> GVL_SYNCHRONEX.xMotorFaultC
+NATIVE BINDING ALLOCATED -> GVL_SYNCHRONEX.xAllocationB06
+NATIVE BINDING FEEDBACK -> GVL_SYNCHRONEX.xFeedbackB06
+NATIVE BINDING Demand: %.1f kW -> GVL_SYNCHRONEX.rDemandB06
+NATIVE BINDING Actual: %.1f kW -> GVL_SYNCHRONEX.rActualB06
+NATIVE WRITE-VARIABLE CONTROL SIM MOTOR FAULT -> GVL_SYNCHRONEX.xMotorFaultD
+NATIVE BINDING MOTOR INJECTION / UNAVAILABLE -> GVL_SYNCHRONEX.xMotorFaultD
+NATIVE BINDING All motor demand: %.1f kW -> GVL_SYNCHRONEX.rMotorDemand
+NATIVE BINDING All motor delivery: %.1f kW -> GVL_SYNCHRONEX.rMotorActual
+NATIVE SCREEN VISU_Motors ELEMENT COUNT 39
+NATIVE BINDING Total consumption: %.4f kWh -> GVL_SYNCHRONEX.rEnergyTotal
+NATIVE BINDING Bank A: %.4f kWh -> GVL_SYNCHRONEX.rEnergyA
+NATIVE BINDING Bank B: %.4f kWh -> GVL_SYNCHRONEX.rEnergyB
+NATIVE BINDING Critical: %.4f kWh -> GVL_SYNCHRONEX.rEnergyCritical
+NATIVE BINDING Essential: %.4f kWh -> GVL_SYNCHRONEX.rEnergyEssential
+NATIVE BINDING Discretionary: %.4f kWh -> GVL_SYNCHRONEX.rEnergyDiscretionary
+NATIVE BINDING Unmet deficit: %.4f kWh -> GVL_SYNCHRONEX.rEnergyUnmet
+NATIVE BINDING Cycle seconds: %.3f -> GVL_SYNCHRONEX.rCycleSec
+NATIVE BINDING Interruption: %.4f h -> GVL_SYNCHRONEX.rInterruptionHours
+NATIVE BINDING TIMEBASE VALID -> GVL_SYNCHRONEX.xEnergyEnabled
+NATIVE BINDING STOPPED RESET PERMITTED -> GVL_SYNCHRONEX.xEnergyResetOK
+NATIVE SCREEN VISU_Energy ELEMENT COUNT 24
+NATIVE BINDING Total active: %.2f kW -> GVL_SYNCHRONEX.rPTotal
+NATIVE BINDING Total reactive: %.2f kvar -> GVL_SYNCHRONEX.rQTotal
+NATIVE BINDING Total apparent: %.2f kVA -> GVL_SYNCHRONEX.rSTotal
+NATIVE BINDING Bank A voltage: %.0f V -> GVL_SYNCHRONEX.rVA
+NATIVE BINDING Bank B voltage: %.0f V -> GVL_SYNCHRONEX.rVB
+NATIVE BINDING Source current: %.2f A -> GVL_SYNCHRONEX.rISource
+NATIVE BINDING Bank A current: %.2f A -> GVL_SYNCHRONEX.rIA
+NATIVE BINDING Bank B current: %.2f A -> GVL_SYNCHRONEX.rIB
+NATIVE BINDING Overall PF: %.3f -> GVL_SYNCHRONEX.rPFTotal
+NATIVE BINDING Bank A PF: %.3f -> GVL_SYNCHRONEX.rPFA
+NATIVE BINDING Bank B PF: %.3f -> GVL_SYNCHRONEX.rPFB
+NATIVE BINDING Low PF threshold: %.2f -> GVL_SYNCHRONEX.rLowPFThreshold
+NATIVE BINDING PF VALUE VALID -> GVL_SYNCHRONEX.xPFValidTotal
+NATIVE BINDING LOW PF ADVISORY -> GVL_SYNCHRONEX.xLowPF
+NATIVE BINDING INVALID VOLTAGE -> GVL_SYNCHRONEX.xMeasurementFault
+NATIVE WRITE-VARIABLE CONTROL TOGGLE INVALID VOLTAGE SIMULATION -> GVL_SYNCHRONEX.xInvalidVoltage
+NATIVE SCREEN VISU_PowerQuality ELEMENT COUNT 29
+NATIVE BINDING NO SOURCE -> GVL_SYNCHRONEX.xAlarmNoSource
+NATIVE BINDING TRANSFORMER A HIGH -> GVL_SYNCHRONEX.xAlarmT1
+NATIVE BINDING TRANSFORMER B HIGH -> GVL_SYNCHRONEX.xAlarmT2
+NATIVE BINDING DEMAND DEFICIT -> GVL_SYNCHRONEX.xAlarmDeficit
+NATIVE BINDING INVALID MEASUREMENT -> GVL_SYNCHRONEX.xAlarmMeasurement
+NATIVE BINDING MOTOR DISCREPANCY -> GVL_SYNCHRONEX.xAlarmMotor
+NATIVE BINDING LOW PF -> GVL_SYNCHRONEX.xAlarmPF
+NATIVE BINDING DISTRIBUTION DEGRADED -> GVL_SYNCHRONEX.xAlarmDistribution
+NATIVE BINDING MODEL FAULT -> GVL_SYNCHRONEX.xAlarmFault
+NATIVE BINDING Active alarm count: %.0f -> GVL_SYNCHRONEX.rAlarmCount
+NATIVE BINDING UNACKNOWLEDGED -> GVL_SYNCHRONEX.xAlarmLatched
+NATIVE BINDING ANY ACTIVE -> GVL_SYNCHRONEX.xAlarmAny
+NATIVE SCREEN VISU_Alarms ELEMENT COUNT 26
+NATIVE BINDING Native scans: %.0f -> GVL_SYNCHRONEX.rScanCount
+NATIVE BINDING Remaining source: %.2f kW -> GVL_SYNCHRONEX.rRemainingP
+NATIVE BINDING Remaining A: %.2f kVA -> GVL_SYNCHRONEX.rRemainingA
+NATIVE BINDING Remaining B: %.2f kVA -> GVL_SYNCHRONEX.rRemainingB
+NATIVE BINDING Loads served: %.0f -> GVL_SYNCHRONEX.rLoadServedCount
+NATIVE BINDING Loads unmet: %.0f -> GVL_SYNCHRONEX.rLoadShedCount
+NATIVE BINDING Demand: %.1f kW -> GVL_SYNCHRONEX.rDemandTotal
+NATIVE BINDING Actual delivery: %.1f kW -> GVL_SYNCHRONEX.rPTotal
+NATIVE BINDING Critical service: %.1f %% -> GVL_SYNCHRONEX.rServicePctCritical
+NATIVE BINDING HEARTBEAT -> GVL_SYNCHRONEX.xHeartbeat
+NATIVE BINDING MODEL HEALTHY -> GVL_SYNCHRONEX.xHmiHealthy
+NATIVE BINDING BUDGET FAULT -> GVL_SYNCHRONEX.xBudgetFault
+NATIVE BINDING SOURCE CONFLICT -> GVL_SYNCHRONEX.xSourceConflict
+NATIVE SCREEN VISU_Diagnostics ELEMENT COUNT 27
+Actual native WebVisu object configured; browser/webserver runtime NOT claimed
+NATIVE VISUAL CHECKPOINT SAVED
+Actual native Alarm Manager object imported/exported; runtime history requires verification
+Trace limitation 'ScriptTraceObject' object has no attribute 'export_native'
+Actual native HMI export saved
+CATEGORY Offline Help
+No Offline Help installed |  | None
+CATEGORY Export/Import
+Exporting object 'VISU_Main [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_Main | 
+Exporting object 'VISU_SingleLine [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_SingleLine | 
+Exporting object 'VISU_Sources [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_Sources | 
+Exporting object 'VISU_Transformers [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_Transformers | 
+Exporting object 'VISU_Loads [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_Loads | 
+Exporting object 'VISU_Motors [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_Motors | 
+Exporting object 'VISU_Energy [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_Energy | 
+Exporting object 'VISU_PowerQuality [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_PowerQuality | 
+Exporting object 'VISU_Alarms [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_Alarms | 
+Exporting object 'VISU_Diagnostics [Device: PLC Logic: Application]' to file 'D:\Project\SYNCHRONEX\Verification\Native_HMI_Actual.export' | VISU_Diagnostics | 
+CATEGORY Build
+------ Build started: Application: Device.Application ------- |  | None
+Typify code... |  | None
+Ambiguous use of name 'Alm_AlarmConfiguration_Alarmgroup_IDs' | Alarm Configuration | None
+Related position | Alarm Configuration | None
+Ambiguous use of name 'Alm_AlarmConfiguration_Alarmgroup_IDs' | Alarm Configuration | None
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 4
+',' or ')' expected instead of 'P1' | VISU_Loads | Input of Element ID 4
+',' expected instead of 'P1' | VISU_Loads | Input of Element ID 8
+',' or ')' expected instead of 'P1' | VISU_Loads | Input of Element ID 8
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 12
+',' or ')' expected instead of 'P1' | VISU_Loads | Input of Element ID 12
+',' expected instead of 'P2' | VISU_Loads | Input of Element ID 16
+',' or ')' expected instead of 'P2' | VISU_Loads | Input of Element ID 16
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 20
+',' or ')' expected instead of 'P2' | VISU_Loads | Input of Element ID 20
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 24
+',' or ')' expected instead of 'P2' | VISU_Loads | Input of Element ID 24
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 28
+',' or ')' expected instead of 'P2' | VISU_Loads | Input of Element ID 28
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 32
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 32
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 36
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 36
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 40
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 40
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 44
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 44
+Unexpected token ',' found | VISU_Loads | Input of Element ID 48
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 48
+',' expected instead of 'P1' | VISU_Loads | Input of Element ID 53
+',' or ')' expected instead of 'P1' | VISU_Loads | Input of Element ID 53
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 57
+',' or ')' expected instead of 'P1' | VISU_Loads | Input of Element ID 57
+Unexpected token ',' found | VISU_Loads | Input of Element ID 61
+',' or ')' expected instead of 'P1' | VISU_Loads | Input of Element ID 61
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 65
+',' or ')' expected instead of 'P2' | VISU_Loads | Input of Element ID 65
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 69
+',' or ')' expected instead of 'P2' | VISU_Loads | Input of Element ID 69
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 73
+',' or ')' expected instead of 'P2' | VISU_Loads | Input of Element ID 73
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 77
+',' or ')' expected instead of 'P2' | VISU_Loads | Input of Element ID 77
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 81
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 81
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 85
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 85
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 89
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 89
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 93
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 93
+Unexpected token 'STRING' found | VISU_Loads | Input of Element ID 97
+',' or ')' expected instead of 'P3' | VISU_Loads | Input of Element ID 97
+Unknown type: 'START' | VISU_Main | Input of Element ID 33
+Unknown type: 'STOP' | VISU_Main | Input of Element ID 34
+Unknown type: 'RESET' | VISU_Main | Input of Element ID 35
+Unknown type: 'ACK' | VISU_Main | Input of Element ID 36
+Internal error in _IStatement: {IF NOT hastype(variable:ENERGY, )}
+;
+{END_IF}
+
+ | VISU_Main | Input of Element ID 37
+',' or ')' expected instead of 'RESET' | VISU_Main | Input of Element ID 37
+',' expected instead of 'MANUAL' | VISU_Main | Input of Element ID 38
+',' or ')' expected instead of 'MANUAL' | VISU_Main | Input of Element ID 38
+',' expected instead of 'MAINTENANCE' | VISU_Main | Input of Element ID 39
+',' or ')' expected instead of 'MAINTENANCE' | VISU_Main | Input of Element ID 39
+',' expected instead of 'MOTOR' | VISU_Motors | Input of Element ID 8
+',' or ')' expected instead of 'MOTOR' | VISU_Motors | Input of Element ID 8
+',' expected instead of 'MOTOR' | VISU_Motors | Input of Element ID 14
+',' or ')' expected instead of 'MOTOR' | VISU_Motors | Input of Element ID 14
+',' expected instead of 'MOTOR' | VISU_Motors | Input of Element ID 20
+',' or ')' expected instead of 'MOTOR' | VISU_Motors | Input of Element ID 20
+',' expected instead of 'MOTOR' | VISU_Motors | Input of Element ID 26
+',' or ')' expected instead of 'MOTOR' | VISU_Motors | Input of Element ID 26
+Unexpected token 'STRING' found | VISU_PowerQuality | Input of Element ID 28
+',' or ')' expected instead of 'INVALID' | VISU_PowerQuality | Input of Element ID 28
+Unexpected token 'STRING' found | VISU_Sources | Input of Element ID 31
+',' or ')' expected instead of 'SIM' | VISU_Sources | Input of Element ID 31
+Unexpected token 'STRING' found | VISU_Sources | Input of Element ID 32
+',' or ')' expected instead of 'SIM' | VISU_Sources | Input of Element ID 32
+Unexpected token 'STRING' found | VISU_Sources | Input of Element ID 33
+',' or ')' expected instead of 'SIM' | VISU_Sources | Input of Element ID 33
+Unexpected token 'STRING' found | VISU_Transformers | Input of Element ID 35
+',' or ')' expected instead of 'SIM' | VISU_Transformers | Input of Element ID 35
+Unexpected token 'STRING' found | VISU_Transformers | Input of Element ID 36
+',' or ')' expected instead of 'SIM' | VISU_Transformers | Input of Element ID 36
+Compile complete -- 80 errors, 0 warnings |  | None
+CATEGORY Additional code checks
+Additional code checks ... |  | None
+Additional code checks complete -- 0 errors |  | None
+FINAL NATIVE HMI BUILD RETURNED AND SAVED
