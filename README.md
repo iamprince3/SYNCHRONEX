@@ -66,11 +66,12 @@ The trace chart is plotted from genuine native CODESYS Trace data, not a screens
 
 ![Source-selection Ladder editor](Screenshots/Ladder_Logic/03_M03_Source_Selection_Rungs_13_16.jpg)
 
-The image gallery contains **12 genuine native CODESYS views**, not generated UI images. See the [Ladder capture index](Screenshots/Ladder_Logic/CAPTURE_STATUS.md) and [HMI capture index](Screenshots/Native_HMI/CAPTURE_STATUS.md). Individual screenshots of all 963 networks are unavailable; the complete actual LD [network register](Documentation/Native_Ladder_Network_Documentation.csv) and [PLCopen source](Source_Code/Ladder/SYNCHRONEX_Core_Native.plcopen.xml) remain available. The 979-page native print did not save a PDF.
+The image gallery contains **12 genuine native CODESYS views**, not generated UI images. See the [Ladder capture index](Screenshots/Ladder_Logic/CAPTURE_STATUS.md) and [HMI capture index](Screenshots/Native_HMI/CAPTURE_STATUS.md). Individual screenshots of all 963 networks are unavailable. The **[162-page complete Ladder Logic PDF](Documentation/SYNCHRONEX_Ladder_Logic.pdf)** contains all nine representative genuine Ladder editor captures (five application and four acceptance harness), followed by all **963 titled application networks + 1 central initialization rung** as searchable native PLCopen node/connection listings. These listings preserve native element IDs and port references; they are exact exported logic, not invented diagrams or individual graphical screenshots. The 979-page native graphical print could not be saved. The [963-network application register](Documentation/Native_Ladder_Network_Documentation.csv), [complete native core PLCopen LD source](Source_Code/Ladder/SYNCHRONEX_Core_Native.plcopen.xml), [native acceptance-harness source](Source_Code/Ladder/SYNCHRONEX_Acceptance_Native.plcopen.xml) and [actual native network-count register](Verification/Native_Core_Network_Count_Actual.csv) are independently available.
 
 ### Download and restore
 
 - [Original native project](SYNCHRONEX.project) and [native project archive](SYNCHRONEX.projectarchive).
+- [162-page complete Ladder Logic evidence (PDF)](Documentation/SYNCHRONEX_Ladder_Logic.pdf) — representative genuine native editor images and the complete searchable application LD connection listing.
 - [64-page technical report (PDF)](Documentation/SYNCHRONEX_Technical_Report.pdf) and [editable Word report](Documentation/SYNCHRONEX_Technical_Report.docx).
 - [Actual corrected acceptance results](Verification/Run02_Core_63Pass/Native_Acceptance_Observed_Results.csv), [final integrated smoke results](Verification/Native_Final_Smoke_Results.json), [actual Trace CSV](Verification/Native_TRACE_SYNCHRONEX_Final.csv), and [independent archive restore build](Verification/Native_Archive_Restore.log).
 - [SHA-256 and size manifest](MANIFEST_SHA256.csv) covers each tracked file except the manifest itself. Use the GitHub Code > Download ZIP button or clone the repository. For independent integrity checking on Windows from the extracted directory, run the following in PowerShell:
@@ -91,7 +92,7 @@ foreach ($row in $manifest) {
 
 - `SYNCHRONEX.project` and `SYNCHRONEX.projectarchive`: original native deliverables.
 - `Source_Code/`: actual CODESYS PLCopen LD exports and native GVL declarations; native HMI, Alarm, WebVisu, Trace exports.
-- `Documentation/`: technical report, native network documentation, variable/load/alarm and HMI registers, calculations, architecture, actual native Trace figure.
+- `Documentation/`: complete Ladder Logic evidence PDF, technical report, native network documentation, variable/load/alarm and HMI registers, calculations, architecture, actual native Trace figure.
 - `Verification/`: actual compiler and runtime evidence, first failed run, corrected 63-pass run, final 15-pass smoke, native trace and archive restore proof.
 - `Screenshots/Ladder_Logic/`: nine genuine native CODESYS captures (five application views, four acceptance harness views); individual screenshot coverage of all 963 rungs is not available.
 - `Screenshots/Native_HMI/`: three genuine native VISU_Main captures, including running and stopped states.

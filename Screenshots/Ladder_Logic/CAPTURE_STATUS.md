@@ -13,3 +13,5 @@ Actual files (direct captures or frames from actual native IDE recordings):
 - [Native_TestPhase_30_Live_Sequence_Advance_Record_094408_t126](Native_TestPhase_30_Live_Sequence_Advance_Record_094408_t126.jpg)
 - [Native_TestPhase_30_Live_T12_Current_Threshold_Record_094408_t114](Native_TestPhase_30_Live_T12_Current_Threshold_Record_094408_t114.jpg)
 - [Native_TestPhase_30_Live](Native_TestPhase_30_Live.jpg)
+
+For all 963 titled application LD networks plus the central PLC_PRG rung, see the [162-page complete Ladder Logic evidence report](../../Documentation/SYNCHRONEX_Ladder_Logic.pdf). Its nine genuine images are representative native screenshots; the remaining pages contain the exact source-derived searchable node/connection listing, rather than synthetic graphical screenshots. The corresponding [native PLCopen source](../../Source_Code/Ladder/SYNCHRONEX_Core_Native.plcopen.xml) and [963-network register](../../Documentation/Native_Ladder_Network_Documentation.csv) remain canonical.
