@@ -105,3 +105,9 @@ Synthetic balanced nominal voltage and fixed common PF; no measured harmonics, t
 ### Licensing
 
 Original project software: [MIT license](LICENSE). [Third-party notices and exclusions](THIRD_PARTY_NOTICES.md).
+
+## Technical report and new-PC SOP (v1.0)
+
+[Technical report & SOP (PDF)](Documentation/SOP_v1.0/SYNCHRONEX_Technical_Report_and_SOP_v1.0.pdf) · [GitHub-readable SOP and Mermaid flowchart](Documentation/SOP_v1.0/SYNCHRONEX_Technical_Report_and_SOP_v1.0.md) · [Supplement SHA-256 checksums](Documentation/SOP_v1.0/SHA256SUMS.txt).
+
+The revised documentation uses recorded repository evidence, distinguishes historical and native/browser simulation results, and does not claim a fresh runtime or physical deployment. Existing engineering reports and restore artifacts remain unchanged.
