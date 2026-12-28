@@ -120,3 +120,12 @@ The revised documentation uses recorded repository evidence, distinguishes histo
 - [Professional portfolio SHA-256 checksums](Documentation/Professional_Portfolio/SHA256SUMS.txt).
 
 The files reproduce recorded project evidence; conceptual figures and unverified cases remain explicitly distinguished. Original project source, historical technical reports and SOP remain unchanged.
+
+
+## Reproduction reference index
+
+Native project/archive; reproduce on CODESYS isolated simulation only.
+
+- Tracked visual or source artifact: [Screenshots/Archived_Review_20261227/VISU_Main_Live_Source1_078.jpg](https://github.com/iamprince3/SYNCHRONEX/blob/5a8e5072335a2e42c0e217ecb5a9efd6fb089962/Screenshots/Archived_Review_20261227/VISU_Main_Live_Source1_078.jpg)
+- Tracked visual or source artifact: [Screenshots/Ladder_Logic/15_M15_HMI_Diagnostics_Live_Rungs_13_16_Record_094408_t102.jpg](https://github.com/iamprince3/SYNCHRONEX/blob/5a8e5072335a2e42c0e217ecb5a9efd6fb089962/Screenshots/Ladder_Logic/15_M15_HMI_Diagnostics_Live_Rungs_13_16_Record_094408_t102.jpg)
+- Recorded verification material: [Screenshots/Ladder_Logic/Native_TestPhase_30_Arm_and_Initialize_Record_094408_t150.jpg](https://github.com/iamprince3/SYNCHRONEX/blob/5a8e5072335a2e42c0e217ecb5a9efd6fb089962/Screenshots/Ladder_Logic/Native_TestPhase_30_Arm_and_Initialize_Record_094408_t150.jpg)
